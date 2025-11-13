@@ -1,0 +1,6 @@
+.star-rating {
+    display: flex;
+    color: #ffc107;
+    font-size: 1rem;
+    gap: 2px;
+}
