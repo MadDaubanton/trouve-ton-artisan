@@ -1,0 +1,33 @@
+
+.app-footer {
+    background-color: #0074C7;
+    position: relative;
+}
+
+.bubble {
+    display: block;
+    margin: 0 auto;
+}
+
+.footer-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 50px 12%;
+}
+
+.footer-content {
+    padding-top: 50px;
+}
+
+.text-block-footer {
+    color: white;
+    border-left: 1px solid white;
+}
+
+.logo-transparent {
+    position: absolute;
+    bottom: -40px;
+    right: -40px;
+    opacity: 20%;
+}
