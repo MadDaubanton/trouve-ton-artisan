@@ -7,8 +7,11 @@ h1 {
 }
 
 .block {
+    position:relative;
     width: 40px;
     height: 15px;
+    margin: 10px 0;
+    align-self: flex-start;
 }
 
 .red {    
@@ -17,4 +20,53 @@ h1 {
 
 .green {
     background-color: #82b864;
+}
+
+.blue {
+    background-color: #0074C7;
+}
+
+.deep-blue {
+    background-color: #00497C;
+}
+
+.main-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 30vh;
+    margin: 0 30px;
+}
+
+.card-home {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 5px;
+    background-color: #F4F4F4;
+    border-radius: 15px;
+    width: 250px;
+    height: 100px;
+    flex-shrink: 0;
+}
+
+.card-home-text {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.card-home .block {
+    position: absolute;
+    top: 5px;
+    left: 10px;
+}
+
+.top {
+    align-self: flex-start;
+}
+
+.bottom {
+    align-self: flex-end;
 }
