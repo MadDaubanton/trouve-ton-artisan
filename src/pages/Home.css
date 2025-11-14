@@ -7,11 +7,8 @@
 }
 
 .block {
-    position:relative;
     width: 40px;
     height: 15px;
-    margin: 10px 0;
-    align-self: flex-start;
 }
 
 .red {    
@@ -30,16 +27,12 @@
     background-color: #00497C;
 }
 
-.main-container {
+.how-to-container {
     position: relative;
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    height: 30vh;
-    margin: 0 30px;
+    padding-top: 40px;
 }
 
-.main-container::before {
+.how-to-container::before {
     content: '';
     position: absolute;
     top: 0;
@@ -50,70 +43,53 @@
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
-
+    z-index: 0;
 }
 
-.card-home {
+.stagger-down {
+    margin-top: 80px !important; 
+}
+
+.how-to-container .card {
     position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    padding: 5px;
-    background-color: #F4F4F4;
-    border-radius: 15px;
-    width: 250px;
-    height: 100px;
-    flex-shrink: 0;
+    z-index: 1;
 }
 
-.card-home-text {
-    text-align: center;
-    margin-top: 30px;
-}
+.artisan-card {
+    border-radius: 12px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  }
+  
+  .artisan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  .artisan-name {
+    font-size: 1.15rem;
+    color: #00497c;
+    font-weight: bold;
+  }
+  
+  .artisan-location {
+    font-size: 0.9rem;
+    color: #6c757d;
+  }
+  
+  .artisan-note-text {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: #555;
+  }
 
-.card-home .block {
-    position: absolute;
-    top: 5px;
-    left: 10px;
-}
+@media (max-width: 767.98px) {
+    .how-to-container::before {
+        display: none;
+    }
 
-.top {
-    align-self: flex-start;
-}
-
-.bottom {
-    align-self: flex-end;
-}
-
-.month-container{
-    display: flex;
-    justify-content: space-around;
-    flex-wrap: wrap;
-    margin: 0 30px;
-
-} 
-
-.month-card {
-    background-color: #F4F4F4;
-    border-radius: 15px;
-    padding: 20px;
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-}
-
-.month-name {
-    font-size: 1.5rem;
-    margin: auto;
-}
-
-.month-job {
-    margin: auto;
-}
-
-.month-location {
-    margin:auto;
+    .stagger-down {
+        margin-top: 0;
+    }
 }
