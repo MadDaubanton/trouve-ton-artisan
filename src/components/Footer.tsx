@@ -35,8 +35,6 @@ const Footer = () => {
                 </div>
             </div>
         </div>
-        <img className="logo-transparent" src="src/assets/BackSVG.png" alt="Logo Rhone Alpes" />
-
     </footer>
 
   );

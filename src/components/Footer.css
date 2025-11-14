@@ -1,7 +1,8 @@
-
 .app-footer {
     background-color: #0074C7;
     position: relative;
+    z-index: 2;
+    overflow: hidden
 }
 
 .bubble {
@@ -10,10 +11,27 @@
 }
 
 .footer-container {
+    position: relative;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     padding: 50px 12%;
+}
+
+.footer-container::before {
+    position: absolute;
+    box-sizing: inherit;
+    opacity: 20%;
+    right: -70px;
+    bottom: -80px;
+    width: 30rem;
+    height: 30rem;
+    content: "";
+    background-image: url('../assets/BackSVG.svg');
+    background-repeat: no-repeat;
+    background-position: top left;
+    background-size: 30rem;
+    z-index: -1;
 }
 
 .footer-content {
@@ -23,11 +41,4 @@
 .text-block-footer {
     color: white;
     border-left: 1px solid white;
-}
-
-.logo-transparent {
-    position: absolute;
-    bottom: -40px;
-    right: -40px;
-    opacity: 20%;
 }
