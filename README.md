@@ -1,73 +1,87 @@
-# React + TypeScript + Vite
+# Trouve Ton Artisan - ReactJS Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a web application built with ReactJS that allows users to find and contact local artisans. It features a search functionality and a contact form that sends emails to the artisans. All of that for an Homework
 
-Currently, two official plugins are available:
+## Project Setup
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+After cloning the repo:
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```sh
+npm install
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### Compile and Hot-Reload for Development
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+To run the application in a development environment with hot-reloading, use the following command:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```sh
+npm run dev
 ```
+
+This will start the React development server.
+
+### Compile and Minify for Production
+
+To build the application for production, use the following command:
+
+```sh
+npm run build
+```
+
+This will create a `dist` folder with the optimized and minified files for deployment.
+
+### MailDev for Email Testing
+
+This project uses MailDev to test email functionality in a development environment. To use MailDev, you need to have it installed and running.
+
+**To start the backend server:**
+
+```sh
+npm run server
+```
+
+This will start the Express server that handles email sending.
+
+**To start MailDev:**
+
+If you have MailDev installed globally, you can run:
+
+```sh
+maildev
+```
+
+Otherwise, you can install it as a development dependency:
+
+```sh
+npm install maildev -D
+```
+
+And then add a script to your `package.json`:
+
+```json
+"scripts": {
+  "maildev": "maildev"
+}
+```
+
+Then you can run:
+
+```sh
+npm run maildev
+```
+
+MailDev will provide a web interface (usually at `http://localhost:1080`) where you can see the emails sent by the application.
+
+## Live Version
+
+The production version of this application is not yet deployed.
+
+## Technologies Used
+
+*   ReactJS
+*   Express
+*   Nodemailer
+*   MailDev
+*   Vite
+*   TypeScript
+*   Sass
