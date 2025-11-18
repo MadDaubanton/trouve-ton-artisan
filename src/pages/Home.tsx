@@ -8,7 +8,7 @@ import type { Artisan } from '../data/artisans';
 
 const Home = () => {
   return (
-    <div className="home-container py-4">
+    <div className="container py-4">
       <h1 className="home-titles">Comment trouver mon artisan⸱e ?</h1>
       <div className="block red mb-5"></div>
 

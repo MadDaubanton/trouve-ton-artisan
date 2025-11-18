@@ -33,7 +33,7 @@ const Search = () => {
   };
 
   return (
-    <div className="search-container py-4">
+    <div className="container py-4">
       <div className="row justify-content-between align-items-center mb-5">
         <div className="col-md-auto">
           <h1 className="search-title">Rechercher un·e artisan·e</h1>

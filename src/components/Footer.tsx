@@ -5,7 +5,7 @@ const Footer = () => {
   return ( 
     <footer className="app-footer">
         <img src="src/assets/Bubble.svg" alt="Bubble" className="bubble" />
-        <div className="footer-container">
+        <div className="container">
             <div className="footer-logo">
                 <img src="src/assets/aura-logo-footer.svg" alt="Logo region rhone alpes" width="300px"/>
             </div>
