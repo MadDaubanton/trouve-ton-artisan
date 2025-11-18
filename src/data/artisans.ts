@@ -7,6 +7,7 @@ export interface Artisan {
     note: string;
     location: string;
     top: boolean;
+    category: string;
 }
 
 const allArtisans: Artisan[] = artisanData as Artisan[];

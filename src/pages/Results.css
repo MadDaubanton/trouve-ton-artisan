@@ -1,0 +1,14 @@
+.results-container {
+    padding: 20px 12%;
+}
+
+.results-title {
+    color: #00497c !important;
+}
+
+.block {
+    width: 40px;
+    height: 15px;
+}
+
+.green { background-color: #82b864; }
