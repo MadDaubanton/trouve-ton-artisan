@@ -1,19 +1,27 @@
 import React from 'react';
 import './Footer.scss';
 
+// Le composant Footer représente le pied de page de l'application.
 const Footer = () => {
   return ( 
+    // La balise sémantique <footer> pour le pied de page, avec une classe pour le style.
     <footer className="app-footer">
+        {/* Image décorative de bulle. */}
         <img src="src/assets/Bubble.svg" alt="Bubble" className="bubble" />
+        {/* Conteneur principal du pied de page. */}
         <div className="container">
+            {/* Section du logo dans le pied de page. */}
             <div className="footer-logo">
                 <img src="src/assets/aura-logo-footer.svg" alt="Logo region rhone alpes" width="300px"/>
             </div>
+            {/* Contenu principal du pied de page, organisé en grille (row). */}
             <div className="footer-content row">
+                {/* Bloc de texte "A propos". */}
                 <div className="text-block-footer col-md-4">
                   <h2>A propos</h2>
                   <p>Trouve Ton Artisan est une plateforme qui vous aide à trouver les meilleurs artisans près de chez vous.</p>
                 </div>
+                {/* Bloc de texte contenant des liens légaux. */}
                 <div className="text-block-footer col-md-4">
                     <p>
                         Mentions Légales <br />
@@ -22,6 +30,7 @@ const Footer = () => {
                         Cookies <br />
                     </p>
                 </div>
+                {/* Bloc de texte avec les coordonnées de Lyon. */}
                 <div className="text-block-footer col-md-4">
                     <h2>Lyon</h2>
                     <p>
@@ -39,5 +48,4 @@ const Footer = () => {
 
   );
 };
-
 export default Footer;
