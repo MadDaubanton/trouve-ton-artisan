@@ -1,7 +1,3 @@
-.home-container {
-    padding: 20px 12%;
-}
-
 .home-titles {
     color: #00497c !important;
 }
@@ -35,7 +31,7 @@
         position: absolute;
         top: 0;
         left: 10%;
-        width: 100%;
+        right: 0;
         height: 100%;
         background-image: url('src/assets/Arrow.svg');
         background-size: contain;

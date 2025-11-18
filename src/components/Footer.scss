@@ -3,6 +3,7 @@
     position: relative;
     z-index: 2;
     overflow: hidden;
+    padding-bottom: 50px;
 }
 
 .bubble {
@@ -10,12 +11,9 @@
     margin: 0 auto;
 }
 
-.footer-container {
+.footer-content {
+    padding: 50px;
     position: relative;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    padding: 50px 12%;
 
     &::before {
         position: absolute;
@@ -32,10 +30,6 @@
         background-size: 30rem;
         z-index: -1;
     }
-}
-
-.footer-content {
-    padding-top: 50px;
 }
 
 .text-block-footer {
