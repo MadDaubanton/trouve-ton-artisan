@@ -1,6 +1,6 @@
 import React from 'react';
-import './Home.css';
-import '../components/StarRating.css'
+import './Home.scss';
+import '../components/StarRating.scss'
 import StarRating from '../components/StarRating';
 
 import { topArtisans } from '../data/artisans';

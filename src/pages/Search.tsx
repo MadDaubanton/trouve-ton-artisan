@@ -3,7 +3,7 @@ import { useNavigate } from'react-router-dom';
 import artisansData from '../assets/datas.json';
 import type { Artisan } from '../data/artisans';
 import StarRating from '../components/StarRating';
-import './Search.css';
+import './Search.scss';
 import { useSearchParams } from 'react-router-dom';
 
 
