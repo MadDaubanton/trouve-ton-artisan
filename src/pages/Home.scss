@@ -29,29 +29,29 @@
 
 .how-to-container {
     position: relative;
-}
 
-.how-to-container::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 10%;
-    width: 100%;
-    height: 100%;
-    background-image: url('src/assets/Arrow.svg');
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    z-index: 0;
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 10%;
+        width: 100%;
+        height: 100%;
+        background-image: url('src/assets/Arrow.svg');
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+        z-index: 0;
+    }
+
+    .card {
+        position: relative;
+        z-index: 1;
+    }
 }
 
 .stagger-down {
     margin-top: 80px !important; 
-}
-
-.how-to-container .card {
-    position: relative;
-    z-index: 1;
 }
 
 .artisan-card {
@@ -59,29 +59,29 @@
     border: 1px solid #e0e0e0;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
     transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
-  }
-  
-  .artisan-card:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
-  }
-  
-  .artisan-name {
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+    }
+}
+
+.artisan-name {
     font-size: 1.15rem;
     color: #00497c;
     font-weight: bold;
-  }
-  
-  .artisan-location {
+}
+
+.artisan-location {
     font-size: 0.9rem;
     color: #6c757d;
-  }
-  
-  .artisan-note-text {
+}
+
+.artisan-note-text {
     font-size: 0.9rem;
     font-weight: bold;
     color: #555;
-  }
+}
 
 @media (max-width: 767.98px) {
     .how-to-container::before {

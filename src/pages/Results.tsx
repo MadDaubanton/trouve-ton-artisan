@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
-import './Results.css';
+import './Results.scss';
 import StarRating from '../components/StarRating'
 import artisansData from '../assets/datas.json';
 
