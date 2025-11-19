@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import './Header.scss';
+import logoImage from '../assets/Logo.png';
 
 // Le composant Header représente l'en-tête de l'application, contenant la navigation et la barre de recherche.
 const Header = () => {
@@ -27,7 +28,7 @@ const Header = () => {
         <div className="container">
           {/* Logo du site, cliquable pour revenir à la page d'accueil. */}
           <Link className="navbar-brand" to="/">
-            <img className="logo" src="src/assets/Logo.png" alt="Logo trouve ton artisant"></img>
+            <img className="logo" src={logoImage} alt="Logo trouve ton artisant"></img>
           </Link>
           {/* Bouton pour afficher/masquer la navigation sur les petits écrans. */}
           <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">

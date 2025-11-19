@@ -1,4 +1,6 @@
 import './Footer.scss';
+import bubbleSvg from '../assets/Bubble.svg';
+import logoFooter from '../assets/aura-logo-footer.svg';
 
 // Le composant Footer représente le pied de page de l'application.
 const Footer = () => {
@@ -6,12 +8,12 @@ const Footer = () => {
     // La balise sémantique <footer> pour le pied de page, avec une classe pour le style.
     <footer className="app-footer">
         {/* Image décorative de bulle. */}
-        <img src="src/assets/Bubble.svg" alt="Bubble" className="bubble" />
+        <img src={bubbleSvg} alt="Bubble" className="bubble" />
         {/* Conteneur principal du pied de page. */}
         <div className="container">
             {/* Section du logo dans le pied de page. */}
             <div className="footer-logo">
-                <img src="src/assets/aura-logo-footer.svg" alt="Logo region rhone alpes" width="300px"/>
+                <img src={logoFooter} alt="Logo region rhone alpes" width="300px"/>
             </div>
             {/* Contenu principal du pied de page, organisé en grille (row). */}
             <div className="footer-content row">
