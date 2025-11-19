@@ -50,14 +50,24 @@ const Search = () => {
           <div className="block red" />
         </div>
         <div className="col-md-5">
+          <label htmlFor="artisan-search" className="visually-hidden">
+            Rechercher un artisan par nom, spécialité, ou lieu
+          </label>
           <input
             type="text"
+            id="artisan-search"
             className="form-control form-control-lg"
             placeholder="Nom, spécialité, lieu..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
           />
         </div>
+      </div>
+
+      <div aria-live="polite" role="status" className="visually-hidden">
+        {filteredArtisans.length > 0
+          ? `${filteredArtisans.length} artisans trouvés.`
+          : "Aucun artisan trouvé."}
       </div>
 
       {/* Grille affichant les résultats de la recherche. */}
