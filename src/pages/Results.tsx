@@ -114,15 +114,14 @@ const Results = () => {
             </div>
             <div className="mb-3">
               <label htmlFor="message" className='form-label'>Votre message</label>
-              <input type="text" className='form-control' id='message' name='message' value={formData.message} onChange={handleInputChange} required />
-            </div>
+              <textarea className='form-control' id='message' name='message' value={formData.message} onChange={handleInputChange} required></textarea>            </div>
             <button type="submit" className="btn btn-primary" disabled={status == 'sending'}>
               {status == 'sending' ? 'Envoi en cours...' : 'Envoyer'}
             </button>
           </form>
           {/* Affiche un message de succès ou d'erreur après la soumission du formulaire. */}
-          {status == 'success' && <div className="alert alert-success mt-3">Message envoyé avec succès!</div>}
-          {status == 'error' && <div className="alert alert-danger mt-3">Un erreur est survenue. Veuillez ressayer plus tard.</div>}
+          {status == 'success' && <div className="alert alert-success mt-3" role="alert">Message envoyé avec succès!</div>}
+          {status == 'error' && <div className="alert alert-danger mt-3" role="alert">Un erreur est survenue. Veuillez ressayer plus tard.</div>}
         </div>
       </div>
 
