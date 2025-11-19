@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate } from'react-router-dom';
 import artisansData from '../assets/datas.json';
 import type { Artisan } from '../data/artisans';

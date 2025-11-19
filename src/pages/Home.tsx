@@ -1,4 +1,3 @@
-import React from 'react';
 import './Home.scss';
 import '../components/StarRating.scss'
 import StarRating from '../components/StarRating';
