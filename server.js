@@ -47,15 +47,15 @@ app.post('/send-email', (req, res) => {
   // Envoi de l'e-mail en utilisant le transporteur configuré.
   transporter.sendMail(mailOptions, (error, info) => {
     if (error) {
-      console.error("Erreur lors de l'envoi de l'e-mail:", error);
+      
       return res.status(500).send(`Erreur lors de l'envoi de l'e-mail.`);
     }
-    console.log('E-mail envoyé: %s', info.messageId);
+    
     res.status(200).send('E-mail envoyé avec succès !');
   });
 });
 
 // Démarrage du serveur et écoute des connexions entrantes sur le port spécifié.
 app.listen(port, () => {
-  console.log(`Le serveur est en cours d'exécution sur http://localhost:${port}`)
+  
 });

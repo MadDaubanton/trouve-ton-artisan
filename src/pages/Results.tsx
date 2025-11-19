@@ -49,7 +49,7 @@ const Results = () => {
       }
     }
     catch (error) {
-      console.error(error);
+      
       setStatus('error'); // Met à jour le statut en cas d'erreur.
     }
   }
