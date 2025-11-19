@@ -53,12 +53,12 @@
 .artisan-card {
     border-radius: 12px;
     border: 1px solid #e0e0e0;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    box-shadow: 0 2px 4px rgb(0 0 0 / 5%);
     transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
 
     &:hover {
         transform: translateY(-5px);
-        box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+        box-shadow: 0 8px 16px rgb(0 0 0 / 10%);
     }
 }
 
@@ -79,7 +79,7 @@
     color: #555;
 }
 
-@media (max-width: 767.98px) {
+@media (width <= 767.98px) {
     .how-to-container::before {
         display: none;
     }
