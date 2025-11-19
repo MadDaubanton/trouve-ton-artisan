@@ -1,4 +1,3 @@
-import React from 'react';
 import './Footer.scss';
 
 // Le composant Footer représente le pied de page de l'application.

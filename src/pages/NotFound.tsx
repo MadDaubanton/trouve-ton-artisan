@@ -1,4 +1,3 @@
-import React from 'react';
 import './NotFound.scss';
 
 // Le composant NotFound est affiché lorsque l'utilisateur navigue vers une URL qui ne correspond à aucune route définie.
